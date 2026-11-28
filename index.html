@@ -1,0 +1,459 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta property="og:title" content="THE GIBIER BRGR STAND｜ジビスタ">
+<meta property="og:description" content="宮崎・銀鏡（しろみ）の猟師がつくる、鹿肉100%パティのジビエバーガー。">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://shoko-and-tama.github.io/gibista/img/ogp.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/logo.png">
+<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>THE GIBIER BRGR STAND</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="宮崎・銀鏡（しろみ）の猟師がつくる、鹿肉100%パティのジビエバーガー。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Zen+Kaku+Gothic+New:wght@400;500&display=swap">
+<style>
+/* 版画の絵本を1冊めくるように、上から下へ。絵は横いっぱい、文は細い1段、余白は広く。 */
+:root{
+  --paper:#F7F2EA;      /* 地：クリーム */
+  --paper-deep:#EFE7DA; /* 章を区切る少し濃い地 */
+  --ink:#1F1A17;        /* 文字 */
+  --ink-soft:#5E5550;   /* 補足の文字 */
+  --red:#E53A30;        /* ジビスタレッド：ロゴ・番号・細い線だけ */
+  --kraft:#B9824F;      /* クラフト：罫・記号 */
+  --line:#D9CDBB;
+  --display:"Fraunces", "Times New Roman", serif;
+  --text:"Zen Kaku Gothic New", "Yu Gothic", "Hiragino Kaku Gothic ProN", "Meiryo", sans-serif;
+  color-scheme: light;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--text);font-size:16px;line-height:2.05;letter-spacing:.04em;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+
+.wrap{padding-left:max(20px, env(safe-area-inset-left,0px));padding-right:max(20px, env(safe-area-inset-right,0px))}
+.col{max-width:34rem;margin-inline:auto}
+
+/* ---------- 入口 ---------- */
+.hero{position:relative;overflow:hidden;background:var(--paper)}
+.hero picture img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:50% 50%}
+.hero .mark{position:absolute;left:50%;top:4.5%;transform:translateX(-50%);width:clamp(58px,7vw,112px)}
+.hero-copy{text-align:center;padding-block:3.5rem 1rem}
+.hero-copy .catch{font-size:clamp(1.15rem,2.2vw,1.45rem);font-weight:500;letter-spacing:.22em;margin:0}
+.hero-copy .sub{font-size:.85rem;color:var(--ink-soft);letter-spacing:.14em;margin:.6rem 0 0}
+.scroll{display:flex;flex-direction:column;align-items:center;gap:.4rem;margin-top:2.6rem;font-family:var(--display);font-style:italic;font-size:.8rem;color:var(--ink-soft);letter-spacing:.2em}
+.scroll i{display:block;width:1px;height:46px;background:var(--red);transform-origin:top;animation:drip 2.4s ease-in-out infinite}
+@keyframes drip{0%{transform:scaleY(0)}50%{transform:scaleY(1)}100%{transform:scaleY(1);opacity:0}}
+@media (max-width:640px){
+  .hero picture img{aspect-ratio:4/5;object-position:46% 50%}
+  .hero .mark{top:5%;width:74px}
+}
+
+/* ---------- ようこそ ---------- */
+.welcome{padding-block:4.5rem 5.5rem;text-align:center}
+.welcome h2{font-weight:500;font-size:1.2rem;letter-spacing:.18em;line-height:1.9;margin:0 0 2rem}
+.welcome h2 span{display:block;font-family:var(--display);font-weight:400;font-size:.82rem;letter-spacing:.26em;color:var(--red);margin-bottom:.8rem}
+.welcome p{margin:0 0 1.2em;font-size:.95rem}
+
+/* ---------- 章 ---------- */
+.chapter{padding-block:0 6rem}
+.chapter + .chapter{border-top:1px solid var(--line);padding-top:0}
+.plate{margin:0;position:relative}
+.plate img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.plate figcaption{font-size:.72rem;color:var(--ink-soft);text-align:right;padding:.5rem max(20px, env(safe-area-inset-right,0px)) 0 0;letter-spacing:.1em}
+@media (max-width:640px){ .plate img{aspect-ratio:4/3} }
+.plate.inset{max-width:1180px;margin-inline:auto;padding-top:4.5rem}
+@media (min-width:900px){ .plate.inset img{border:1px solid var(--line)} }
+
+.head{display:flex;align-items:baseline;gap:1.1rem;margin:3.6rem 0 1.8rem}
+.num{font-family:var(--display);font-weight:400;font-style:italic;color:var(--red);font-size:1rem;letter-spacing:.08em;flex:none}
+.num::after{content:"";display:inline-block;width:28px;height:1px;background:var(--red);vertical-align:middle;margin-left:.8rem}
+.head h2{margin:0;font-weight:500;font-size:clamp(1.15rem,2.4vw,1.4rem);letter-spacing:.16em;line-height:1.7;text-wrap:balance}
+.chapter p{margin:0 0 1.3em}
+.note{font-size:.78rem;color:var(--ink-soft);line-height:1.8}
+
+/* グラフ（社長が描く図。色はブランドの3色だけ） */
+.chart{margin:2.8rem 0 2.6rem;padding:1.6rem 0 0;border-top:1px solid var(--line)}
+.chart figcaption b{display:block;font-weight:500;font-size:1.02rem;letter-spacing:.12em}
+.chart figcaption span{display:block;font-size:.76rem;color:var(--ink-soft);letter-spacing:.06em;margin-top:.2rem}
+.chart-svg{width:100%;height:auto;display:block;margin-top:1rem;overflow:visible}
+.chart-svg .grid{stroke:var(--line);stroke-width:1}
+.chart-svg text{font-family:var(--text);font-size:11px;fill:var(--ink-soft);letter-spacing:.04em}
+.chart-svg .lab{font-size:12px;fill:var(--ink)}
+.chart-svg .ln{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:0;transition:stroke-dashoffset 2.2s ease-out}
+.l-tot{stroke:#8E857D}.dot.l-tot{fill:#8E857D}.lab.l-tot{fill:var(--ink-soft)}
+.l-deer{stroke:var(--red)}.dot.l-deer{fill:var(--red)}.lab.l-deer{fill:var(--red)}
+.l-boar{stroke:var(--kraft)}.dot.l-boar{fill:var(--kraft)}.lab.l-boar{fill:#8A5E35}
+.chart-svg .dot{stroke:none}
+.b-all{fill:#CFC3B1}.b-old{fill:var(--kraft)}
+.bar rect{transform-box:fill-box;transform-origin:bottom;transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
+.chart.pre .ln{stroke-dashoffset:1}
+.chart.pre .bar rect{transform:scaleY(0)}
+.legend{display:flex;flex-wrap:wrap;gap:.3rem 1.1rem;align-items:center;font-size:.74rem;color:var(--ink-soft);margin:.6rem 0 0}
+.legend i{display:inline-block;width:18px;height:2px;margin-right:.4rem;vertical-align:middle}
+.k-tot{background:#8E857D}.k-deer{background:var(--red)}.k-boar{background:var(--kraft)}
+.k-all{background:#CFC3B1;height:10px!important;width:10px!important}.k-old{background:var(--kraft);height:10px!important;width:10px!important}
+.src{font-size:.84rem;line-height:1.85;margin:.9rem 0 0!important}
+.src cite,cite.inline{display:block;font-style:normal;font-size:.72rem;color:var(--ink-soft);margin-top:.3rem}
+.k-past{background:#CFC3B1;height:10px!important;width:10px!important}.k-now{background:var(--red);height:10px!important;width:10px!important}
+.b-past{fill:#CFC3B1}.b-now{fill:var(--red)}
+.herd{display:grid;grid-template-columns:repeat(10,1fr);gap:.3rem;margin-top:1.4rem}
+.herd img{width:100%;height:auto;opacity:.22;filter:grayscale(1);transition:opacity .8s,filter .8s}
+.herd img.on{opacity:1;filter:none}
+.chart.pre .herd img.on{opacity:.22;filter:grayscale(1)}
+.herd-key{display:flex;gap:1.4rem;font-size:.76rem;color:var(--ink-soft);margin:.7rem 0 0!important}
+.herd-key span::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:#CFC3B1;margin-right:.4rem;vertical-align:middle}
+.herd-key span.on::before{background:#5A3A22}
+@media (max-width:640px){ .herd{grid-template-columns:repeat(5,1fr);gap:.6rem .8rem;max-width:18rem} }
+@media (max-width:640px){ .chart-svg text{font-size:21px} .chart-svg .lab:not(.num){display:none} .chart-svg .lab.num{font-size:22px} .chart-svg .ln{stroke-width:3} .chart-svg .dot{r:5px} }
+/* 流れの図（アイコンはChatGPTの版画） */
+.flow{list-style:none;padding:0;margin:2.6rem 0 2.2rem;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.8rem;position:relative}
+.flow li{display:flex;flex-direction:column;align-items:center;text-align:center;gap:.7rem;position:relative}
+.flow li:not(:last-child)::after{content:"";position:absolute;top:calc(50% - 0px);top:2.9rem;left:calc(50% + 3.1rem);right:calc(-50% + 3.1rem);height:1px;background:var(--kraft)}
+.flow img{width:5.8rem;height:5.8rem;border-radius:50%}
+.flow b{display:block;font-weight:500;font-size:.86rem;letter-spacing:.12em}
+.flow span{display:block;font-size:.72rem;line-height:1.7;color:var(--ink-soft);margin-top:.2rem}
+@media (max-width:640px){
+  .flow{grid-template-columns:1fr;gap:0}
+  .flow li{flex-direction:row;text-align:left;gap:1.1rem;padding:.8rem 0}
+  .flow li:not(:last-child)::after{left:2.9rem;right:auto;top:calc(.8rem + 5.8rem);width:1px;height:1.6rem;top:auto;bottom:-.8rem}
+  .flow img{width:4.6rem;height:4.6rem;flex:none}
+  .flow span{font-size:.86rem}
+  .flow li:not(:last-child)::after{left:2.3rem;height:1.6rem;bottom:-.8rem}
+}
+/* メニュー */
+.menu{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:2.4rem;align-items:center;margin:2.8rem 0 1rem}
+.menu .photo img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.menu .photo figcaption{font-size:.72rem;color:var(--ink-soft);margin-top:.4rem;letter-spacing:.1em}
+.menu figure{margin:0}
+.menu .photo{max-width:300px;width:100%;justify-self:end}
+@media (max-width:640px){ .menu .photo{justify-self:center;max-width:260px} }
+.menu dl{margin:0}
+.menu dt{font-family:var(--display);font-weight:600;letter-spacing:.18em;font-size:.95rem}
+.menu dt small{font-family:var(--text);font-weight:400;font-size:.75rem;letter-spacing:.08em;color:var(--ink-soft);margin-left:.6rem}
+.menu dd{margin:.2rem 0 1.6rem;font-size:.86rem;line-height:1.85}
+@media (max-width:640px){ .menu{grid-template-columns:1fr;gap:1.6rem} }
+.wide{max-width:46rem;margin-inline:auto}
+.menu-lead{font-family:var(--display);font-style:italic;color:var(--red);font-size:.82rem;letter-spacing:.2em;margin:2.6rem 0 1.2rem!important;text-align:center}
+.burgers{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:2rem}
+.burgers li{display:flex;flex-direction:column;gap:1rem}
+.burgers figure{margin:0;overflow:hidden}
+.burgers img{width:100%;aspect-ratio:4/5;object-fit:cover;transition:transform .6s}
+.burgers li:hover img{transform:scale(1.03)}
+.burgers .en{font-family:var(--display);font-weight:600;font-size:.78rem;letter-spacing:.14em;color:var(--red);margin:0!important}
+.burgers h3{font-weight:500;font-size:1.05rem;letter-spacing:.1em;margin:.2rem 0 .4rem}
+.burgers .desc{font-size:.8rem;line-height:1.8;color:var(--ink-soft);margin:0!important}
+.gallery figcaption .cat{display:block;font-family:var(--display);font-size:.68rem;letter-spacing:.16em;color:var(--red)}
+.gallery figcaption b{display:block;font-weight:500;font-size:.86rem;color:var(--ink);letter-spacing:.06em}
+.gallery figcaption .d{display:block;font-size:.72rem;line-height:1.6;margin-top:.2rem}
+.gallery img{aspect-ratio:1!important}
+@media (max-width:640px){ .burgers{grid-template-columns:1fr;gap:2.4rem} .gallery li{flex-basis:58%} }
+.gallery{list-style:none;margin:2rem 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.9rem}
+.gallery figure{margin:0}
+.gallery img{width:100%;aspect-ratio:4/5;object-fit:cover;transition:transform .5s}
+.gallery li{overflow:hidden}
+.gallery li:hover img{transform:scale(1.04)}
+.gallery figcaption{font-size:.74rem;letter-spacing:.08em;margin-top:.5rem;color:var(--ink-soft)}
+.gnote{margin-top:1rem!important;text-align:right}
+@media (max-width:640px){
+  .gallery{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:max(20px, env(safe-area-inset-left,0px));gap:.8rem;margin-inline:calc(-1 * max(20px, env(safe-area-inset-left,0px)));padding-inline:max(20px, env(safe-area-inset-left,0px));padding-bottom:.6rem;scrollbar-width:none}
+  .gallery::-webkit-scrollbar{display:none}
+  .gallery li{flex:0 0 62%;scroll-snap-align:start}
+  .gnote{text-align:left}
+}
+
+
+/* 銀鏡の地図（ChatGPTの版画の地図に、文字だけ社長が置く） */
+.map{position:relative;margin:2.6rem auto 2.4rem;max-width:24rem}
+.map img{width:100%}
+.map .pin,.map .lbl{position:absolute;transform:translate(.9rem,-50%);font-size:.8rem;letter-spacing:.1em;line-height:1.5;white-space:nowrap;color:var(--ink)}
+.map .pin{background:rgba(247,242,234,.88);padding:.35rem .7rem;border-left:1px solid var(--red);font-size:.72rem;color:var(--ink-soft)}
+.map .pin b{display:block;font-weight:500;font-size:.88rem;color:var(--ink)}
+.map .lbl{transform:translate(-50%,-50%);writing-mode:vertical-rl;letter-spacing:.5em;font-size:.82rem;color:#F7F2EA;text-shadow:0 0 6px rgba(31,26,23,.6)}
+.map .lbl.sea{color:#F7F2EA;text-shadow:none;opacity:.9}
+.map .airport{position:absolute;transform:translate(-11px,-50%);display:flex;align-items:center;gap:.35rem;font-size:.74rem;letter-spacing:.08em;white-space:nowrap}
+.map .airport svg{width:22px;height:22px;fill:var(--ink);background:rgba(247,242,234,.92);border-radius:50%;padding:3px;transform:rotate(45deg)}
+.map .airport b{font-weight:500;color:#F7F2EA}
+.map figcaption{font-size:.72rem;color:var(--ink-soft);text-align:right;margin-top:.4rem;letter-spacing:.1em}
+/* 締め */
+.closing{background:var(--paper-deep);padding-block:0 5rem;text-align:center}
+.closing .plate img{aspect-ratio:21/9;object-position:50% 70%}
+@media (max-width:640px){ .closing .plate img{aspect-ratio:4/3} }
+.closing h2{font-weight:500;font-size:clamp(1.15rem,2.4vw,1.4rem);letter-spacing:.18em;margin:3.6rem 0 1.6rem}
+.closing h2 span{display:block;font-family:var(--display);font-style:italic;font-weight:400;font-size:.82rem;letter-spacing:.24em;color:var(--red);margin-bottom:.8rem}
+.links{display:flex;flex-wrap:wrap;gap:1rem;justify-content:center;margin:2.4rem 0 3rem}
+.btn{display:flex;align-items:center;gap:1rem;min-height:60px;min-width:min(100%,19rem);padding:.8rem 1.3rem;text-decoration:none;text-align:left;font-size:.92rem;letter-spacing:.1em;cursor:pointer;transition:transform .15s,box-shadow .2s,background .2s;-webkit-tap-highlight-color:transparent}
+.btn .t{flex:1;display:flex;flex-direction:column;line-height:1.5;font-weight:500}
+.btn small{font-family:var(--display);font-weight:400;font-size:.74rem;letter-spacing:.06em;opacity:.8}
+.btn .ic{width:26px;height:26px;flex:none;fill:none;stroke:currentColor;stroke-width:1.6}
+.btn .ic .fill{fill:currentColor;stroke:none}
+.btn .arr{width:22px;height:10px;flex:none;stroke:currentColor;fill:none;stroke-width:1.3;transition:transform .2s}
+.btn:hover .arr{transform:translateX(4px)}
+.btn:active{transform:scale(.98)}
+.btn-ig{background:var(--ink);color:var(--paper)}
+.btn-ig:hover{background:#3A322D}
+.btn-line{background:var(--red);color:#fff}
+.btn-line:hover{background:#C9302A}
+.btn-line .ic{fill:currentColor;stroke:none}
+.open-date{display:inline-flex;align-items:baseline;gap:1rem;margin:.4rem 0 1.4rem;padding:.7rem 1.4rem;border-top:1px solid var(--red);border-bottom:1px solid var(--red);font-size:1.05rem;letter-spacing:.14em}
+.open-date span{font-family:var(--display);font-style:italic;font-size:.8rem;color:var(--red);letter-spacing:.16em}
+.closing .last{font-size:.95rem;letter-spacing:.14em;line-height:2.2}
+
+footer{padding-block:3rem;text-align:center;font-size:.74rem;color:var(--ink-soft);letter-spacing:.1em;line-height:2}
+footer img{width:64px;margin:0 auto 1.2rem}
+
+/* ---------- 絵の動き（止まっていても絵は全部見える。動きは足すだけ） ---------- */
+.hero picture, .plate .frame{display:block;position:relative;overflow:hidden}
+.plate .frame img, .hero picture img{will-change:transform}
+.drift{animation:drift 26s ease-in-out infinite alternate}
+@keyframes drift{from{transform:scale(1.04) translate(0,0)}to{transform:scale(1.1) translate(-1.6%,-1%)}}
+.drift{translate:0 var(--py,0px)}
+/* 霧：やわらかい帯がゆっくり横に流れる */
+.mist{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.mist::before,.mist::after{content:"";position:absolute;left:-50%;width:200%;height:38%;
+  background:radial-gradient(ellipse 22% 60% at 20% 50%,rgba(247,242,234,.55),transparent 70%),
+             radial-gradient(ellipse 18% 50% at 55% 40%,rgba(247,242,234,.45),transparent 70%),
+             radial-gradient(ellipse 25% 55% at 85% 60%,rgba(247,242,234,.5),transparent 70%);
+  filter:blur(6px);animation:mist 38s linear infinite}
+.mist::before{top:var(--m1,38%)}
+.mist::after{top:var(--m2,58%);animation-duration:54s;animation-direction:reverse;opacity:.8}
+@keyframes mist{from{transform:translateX(0)}to{transform:translateX(25%)}}
+/* 湯気・煙：ふわっと上がって消える */
+.steam{position:absolute;pointer-events:none;width:7%;aspect-ratio:1/2.4;left:var(--x);top:var(--y);transform:translate(-50%,-100%)}
+.steam i{position:absolute;bottom:0;left:50%;width:46%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(247,242,234,.75),rgba(247,242,234,0) 70%);filter:blur(3px);animation:steam 4.8s ease-out infinite;opacity:0}
+.steam i:nth-child(2){animation-delay:1.6s}
+.steam i:nth-child(3){animation-delay:3.2s}
+@keyframes steam{0%{transform:translate(-50%,0) scale(.6);opacity:0}20%{opacity:.9}100%{transform:translate(-20%,-260%) scale(1.8);opacity:0}}
+@media (max-width:640px){ .steam{left:var(--xm);width:9%} }
+@media (prefers-reduced-motion:reduce){
+  .scroll i,.drift,.mist::before,.mist::after,.steam i{animation:none}
+  .drift{translate:none}
+}
+
+
+/* 動く絵（背景＋動物のポーズ違いを重ねる。動きを止めても1枚目のポーズで絵は完成） */
+.stage{position:relative;overflow:hidden}
+svg.scene{display:block;width:100%;height:auto;aspect-ratio:16/9;overflow:hidden}
+@media (max-width:640px){ .hero svg.scene{aspect-ratio:4/5} .plate svg.scene{aspect-ratio:5/4} }
+.anim image{opacity:0}
+.anim image.f1{opacity:1}
+@media (prefers-reduced-motion:no-preference){
+  .deer image.f1{animation:d1 20s infinite}
+  .deer image.f2{animation:d2 20s infinite}
+  .deer image.f3{animation:d3 20s infinite}
+  @keyframes d1{0%,38%{opacity:1}41%,63%{opacity:0}66%,78%{opacity:1}81%,93%{opacity:0}96%,100%{opacity:1}}
+  @keyframes d3{0%,38%{opacity:0}41%,63%{opacity:1}66%,100%{opacity:0}}
+  @keyframes d2{0%,78%{opacity:0}81%,93%{opacity:1}96%,100%{opacity:0}}
+  .deer{animation:breathe 4s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}
+  @keyframes breathe{50%{transform:scale(1.006,1.012)}}
+  .stag image.f1{animation:sa 3.2s infinite}.stag image.f2{animation:sb 3.2s infinite}
+  .doe image.f1{animation:sa 5.6s 1s infinite}.doe image.f2{animation:sb 5.6s 1s infinite}
+  .boar image.f1{animation:sa 1.3s infinite steps(1)}.boar image.f2{animation:sb 1.3s infinite steps(1)}
+  @keyframes sa{0%,55%{opacity:1}62%,93%{opacity:0}100%{opacity:1}}
+  @keyframes sb{0%,55%{opacity:0}62%,93%{opacity:1}100%{opacity:0}}
+}
+/* ---------- スマホで読みやすく ---------- */
+@media (max-width:640px){
+  body{font-size:16.5px;line-height:1.95;letter-spacing:.03em}
+  .plate img,.plate .frame img{aspect-ratio:5/4}
+  .head{flex-direction:column;gap:.5rem;margin:2.8rem 0 1.4rem}
+  .head h2{font-size:1.22rem;letter-spacing:.12em}
+  .chapter{padding-block:0 4.5rem}
+  .plate.inset{padding-top:3rem}
+  .welcome{padding-block:3.5rem 4rem}
+  .welcome p{font-size:1rem;text-align:left}
+  .welcome h2{text-align:center}
+  .links{flex-direction:column;align-items:stretch}
+  .btn{justify-content:space-between}
+  .note{font-size:.82rem}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="stage"><svg class="scene drift" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" role="img" aria-label="霧の流れる山あいの集落と、尾根に立つ一頭のシカの版画風の絵"><defs>
+<filter id="h-blur"><feGaussianBlur stdDeviation="14"/></filter>
+<filter id="h-sway" filterUnits="userSpaceOnUse" x="0" y="0" width="1600" height="900">
+ <feTurbulence type="fractalNoise" baseFrequency="0.008 0.02" numOctaves="2" seed="3" result="n"/>
+ <feOffset in="n" dx="0" result="m"><animate attributeName="dx" from="0" to="-160" dur="9s" repeatCount="indefinite"/></feOffset>
+ <feDisplacementMap in="SourceGraphic" in2="m" scale="7" xChannelSelector="R" yChannelSelector="G"/>
+</filter>
+<mask id="h-mk-sway" maskUnits="userSpaceOnUse" x="0" y="0" width="1600" height="900"><g filter="url(#h-blur)" fill="#fff"><polygon points="0,520 320,560 560,690 520,770 400,900 0,900"/><polygon points="1240,800 1600,760 1600,900 1230,900"/><polygon points="240,680 820,690 840,770 240,790"/><polygon points="1250,500 1600,430 1600,760 1250,760"/></g></mask>
+<filter id="h-flow" filterUnits="userSpaceOnUse" x="0" y="0" width="1600" height="900">
+ <feTurbulence type="fractalNoise" baseFrequency="0.03 0.09" numOctaves="2" seed="7" result="n"/>
+ <feOffset in="n" result="m"><animate attributeName="dx" from="0" to="-90" dur="3s" repeatCount="indefinite"/><animate attributeName="dy" from="0" to="90" dur="3s" repeatCount="indefinite"/></feOffset>
+ <feDisplacementMap in="SourceGraphic" in2="m" scale="9" xChannelSelector="R" yChannelSelector="G"/>
+</filter>
+<mask id="h-mk-flow" maskUnits="userSpaceOnUse" x="0" y="0" width="1600" height="900"><polygon points="1215,752 1268,758 1205,822 1150,862 1090,900 1015,900 1075,842 1150,792" fill="#fff" filter="url(#h-blur)"/></mask></defs><image href="img/e1bg.webp" width="1600" height="900"/><g mask="url(#h-mk-flow)"><image href="img/e1bg.webp" width="1600" height="900" filter="url(#h-flow)"/></g><g mask="url(#h-mk-sway)"><image href="img/e1bg.webp" width="1600" height="900" filter="url(#h-sway)"/></g><g class="anim deer"><image class="f1" href="img/hero_deer1.webp" x="462" y="402" width="364" height="369"/><image class="f2" href="img/hero_deer2.webp" x="462" y="402" width="364" height="369"/><image class="f3" href="img/hero_deer3.webp" x="462" y="402" width="364" height="369"/></g></svg></div>
+  <div class="mist" style="--m1:30%;--m2:52%"></div>
+  <img class="mark" src="img/logo.png" alt="THE GIBIER BRGR STAND" width="299" height="400">
+</header>
+
+<div class="wrap hero-copy">
+  <p class="catch">ジビエを、いつもの一食に。</p>
+  <p class="sub">宮崎・銀鏡（しろみ）の猟師がつくる、鹿肉100%のバーガー</p>
+  <div class="scroll" aria-hidden="true">story<i></i></div>
+</div>
+
+<main>
+<section class="wrap welcome">
+  <div class="col">
+    <h2><span>WELCOME</span>ようこそ、<br>THE GIBIER BRGR STANDへ。</h2>
+    <p>ここは、山で獲れたシカの肉だけでパティをつくる、ジビエバーガーのスタンドです。</p>
+    <p>宮崎の山あいの集落・銀鏡（しろみ）に移り住んだ私たちが、山で暮らして知ったことを、ひとつのバーガーにしました。</p>
+    <p>焼きあがるまで、少しだけ、山のお話におつきあいください。</p>
+  </div>
+</section>
+
+<section class="chapter" aria-labelledby="c1">
+  <figure class="plate"><div class="frame"><svg class="scene drift" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" role="img" aria-label="月明かりの段々畑で、野菜を食べるシカと、土を掘るイノシシの絵"><defs>
+<filter id="f-blur"><feGaussianBlur stdDeviation="14"/></filter>
+<filter id="f-sway" filterUnits="userSpaceOnUse" x="0" y="0" width="1600" height="900">
+ <feTurbulence type="fractalNoise" baseFrequency="0.008 0.02" numOctaves="2" seed="3" result="n"/>
+ <feOffset in="n" dx="0" result="m"><animate attributeName="dx" from="0" to="-160" dur="9s" repeatCount="indefinite"/></feOffset>
+ <feDisplacementMap in="SourceGraphic" in2="m" scale="7" xChannelSelector="R" yChannelSelector="G"/>
+</filter>
+<mask id="f-mk-sway" maskUnits="userSpaceOnUse" x="0" y="0" width="1600" height="900"><g filter="url(#f-blur)" fill="#fff"><polygon points="80,210 490,210 490,440 80,440"/><polygon points="350,90 690,90 690,370 350,370"/><polygon points="0,690 1600,690 1600,900 0,900"/></g></mask></defs><image href="img/e2bg.webp" width="1600" height="900"/><g mask="url(#f-mk-sway)"><image href="img/e2bg.webp" width="1600" height="900" filter="url(#f-sway)"/></g><g class="anim stag"><image class="f1" href="img/stag1.webp" x="300" y="520" width="383" height="333"/><image class="f2" href="img/stag2.webp" x="300" y="520" width="383" height="333"/></g><g class="anim boar"><image class="f1" href="img/boar1.webp" x="800" y="520" width="188" height="101"/><image class="f2" href="img/boar2.webp" x="800" y="520" width="188" height="101"/></g><g class="anim doe"><image class="f1" href="img/doe1.webp" x="1080" y="600" width="245" height="197"/><image class="f2" href="img/doe2.webp" x="1080" y="600" width="245" height="197"/></g></svg><div class="mist"></div></div></figure>
+  <div class="wrap"><div class="col">
+    <div class="head"><span class="num">01</span><h2 id="c1">山で、起きていること</h2></div>
+    <p>日本の山里では、シカやイノシシが増えすぎて、畑の野菜や山の木が食べられています。</p>
+    <p>ゆずの木は下の枝の葉を食べられ、杉は皮をはがされて枯れていきます。イノシシは土を掘り返し、畑の根を切ってしまいます。</p>
+    <figure class="chart" role="img" aria-label="シカとイノシシによる農作物の被害額の推移。シカは令和元年度53億円から令和7年度76億円に増えた。イノシシは令和7年度44億円">
+      <figcaption><b>シカの被害は、また増えています</b><span>シカとイノシシによる農作物の被害額（全国・億円）</span></figcaption>
+      <svg viewBox="0 0 640 280" class="chart-svg" aria-hidden="true"><line x1="40" x2="544" y1="246.0" y2="246.0" class="grid"/><text x="32" y="250.0" class="ax" text-anchor="end">0</text><line x1="40" x2="544" y1="188.5" y2="188.5" class="grid"/><text x="32" y="192.5" class="ax" text-anchor="end">25</text><line x1="40" x2="544" y1="131.0" y2="131.0" class="grid"/><text x="32" y="135.0" class="ax" text-anchor="end">50</text><line x1="40" x2="544" y1="73.5" y2="73.5" class="grid"/><text x="32" y="77.5" class="ax" text-anchor="end">75</text><line x1="40" x2="544" y1="16.0" y2="16.0" class="grid"/><text x="32" y="20.0" class="ax" text-anchor="end">100</text><text x="40.0" y="270" class="ax" text-anchor="middle">H22</text><text x="140.8" y="270" class="ax" text-anchor="middle">H25</text><text x="241.6" y="270" class="ax" text-anchor="middle">H28</text><text x="342.4" y="270" class="ax" text-anchor="middle">R1</text><text x="443.2" y="270" class="ax" text-anchor="middle">R4</text><text x="544.0" y="270" class="ax" text-anchor="middle">R7</text><path d="M40.0 66.6 L73.6 55.1 L107.2 57.4 L140.8 71.2 L174.4 96.5 L208.0 108.0 L241.6 117.2 L275.2 119.5 L308.8 121.8 L342.4 124.1 L376.0 117.2 L409.6 105.7 L443.2 96.5 L476.8 85.0 L510.4 75.8 L544.0 71.2" class="ln l-deer" pathLength="1"/><circle cx="544.0" cy="71.2" r="3.5" class="dot l-deer"/><text x="553.0" y="76.2" class="lab l-deer">シカ 76億円</text><path d="M40.0 89.6 L73.6 103.4 L107.2 103.4 L140.8 119.5 L174.4 119.5 L208.0 128.7 L241.6 128.7 L275.2 135.6 L308.8 137.9 L342.4 140.2 L376.0 140.2 L409.6 156.3 L443.2 160.9 L476.8 163.2 L510.4 142.5 L544.0 144.8" class="ln l-boar" pathLength="1"/><circle cx="544.0" cy="144.8" r="3.5" class="dot l-boar"/><text x="553.0" y="149.8" class="lab l-boar">イノシシ 44億円</text><circle cx="342.4" cy="124.1" r="3" class="dot l-deer"/><text x="342.4" y="144.1" class="lab l-deer" text-anchor="middle">53</text></svg>
+      <p class="legend"><i class="k-deer"></i>シカ<i class="k-boar"></i>イノシシ</p>
+      <p class="src">シカの被害は、令和元年度の53億円から、令和7年度は76億円へ。鳥なども合わせた被害の合計は、令和7年度で183億円です。<cite>農林水産省「野生鳥獣による農作物被害状況の推移」（平成22〜令和7年度）</cite></p>
+    </figure>
+    <figure class="chart" role="img" aria-label="推定の数。シカは2013年度末243万頭、2024年度末236万頭。イノシシは152万頭と157万頭">
+      <figcaption><b>捕っても、数は減っていません</b><span>推定の数（中央値・万頭）</span></figcaption>
+      <svg viewBox="0 0 640 260" class="chart-svg" aria-hidden="true"><line x1="40" x2="620" y1="222.0" y2="222.0" class="grid"/><text x="32" y="226.0" class="ax" text-anchor="end">0</text><line x1="40" x2="620" y1="154.7" y2="154.7" class="grid"/><text x="32" y="158.7" class="ax" text-anchor="end">100</text><line x1="40" x2="620" y1="87.3" y2="87.3" class="grid"/><text x="32" y="91.3" class="ax" text-anchor="end">200</text><line x1="40" x2="620" y1="20.0" y2="20.0" class="grid"/><text x="32" y="24.0" class="ax" text-anchor="end">300</text><g class="bar"><rect x="115.0" y="58.4" width="64" height="163.6" class="b-past"/></g><text x="147.0" y="51.4" class="lab num" text-anchor="middle">243</text><g class="bar"><rect x="191.0" y="63.1" width="64" height="158.9" class="b-now"/></g><text x="223.0" y="56.1" class="lab num" text-anchor="middle">236</text><text x="185.0" y="248" class="ax name" text-anchor="middle">シカ（本州以南）</text><g class="bar"><rect x="405.0" y="119.7" width="64" height="102.3" class="b-past"/></g><text x="437.0" y="112.7" class="lab num" text-anchor="middle">152</text><g class="bar"><rect x="481.0" y="116.3" width="64" height="105.7" class="b-now"/></g><text x="513.0" y="109.3" class="lab num" text-anchor="middle">157</text><text x="475.0" y="248" class="ax name" text-anchor="middle">イノシシ</text></svg>
+      <p class="legend"><i class="k-past"></i>2013年度末<i class="k-now"></i>2024年度末</p>
+      <p class="src">シカは本州から南だけで、11年前とほとんど同じ約236万頭。イノシシは約157万頭です。<cite>環境省 個体数の推定（2026年10月発表・中央値）</cite></p>
+    </figure>
+    <figure class="chart" role="img" aria-label="狩猟免許を持つ人の数。1975年度約52万人から2021年度約21万人に減り、60歳以上の割合は9%から56%に増えた">
+      <figcaption><b>捕る人は、減って、年を重ねています</b><span>狩猟免許を持つ人の数（万人）</span></figcaption>
+      <svg viewBox="0 0 640 260" class="chart-svg" aria-hidden="true"><line x1="40" x2="620" y1="226.0" y2="226.0" class="grid"/><text x="32" y="230.0" class="ax" text-anchor="end">0</text><line x1="40" x2="620" y1="157.3" y2="157.3" class="grid"/><text x="32" y="161.3" class="ax" text-anchor="end">20</text><line x1="40" x2="620" y1="88.7" y2="88.7" class="grid"/><text x="32" y="92.7" class="ax" text-anchor="end">40</text><line x1="40" x2="620" y1="20.0" y2="20.0" class="grid"/><text x="32" y="24.0" class="ax" text-anchor="end">60</text><g class="bar"><rect x="65.3" y="48.2" width="46" height="177.8" class="b-all"/><rect x="65.3" y="210.3" width="46" height="15.7" class="b-old"/></g><text x="88.3" y="250" class="ax" text-anchor="middle">1975</text><text x="88.3" y="41.2" class="lab num" text-anchor="middle">52</text><g class="bar"><rect x="162.0" y="114.0" width="46" height="112.0" class="b-all"/><rect x="162.0" y="211.7" width="46" height="14.3" class="b-old"/></g><text x="185.0" y="250" class="ax" text-anchor="middle">1985</text><text x="185.0" y="107.0" class="lab num" text-anchor="middle">33</text><g class="bar"><rect x="258.7" y="141.5" width="46" height="84.5" class="b-all"/><rect x="258.7" y="200.6" width="46" height="25.4" class="b-old"/></g><text x="281.7" y="250" class="ax" text-anchor="middle">1995</text><text x="281.7" y="134.5" class="lab num" text-anchor="middle">25</text><g class="bar"><rect x="355.3" y="156.1" width="46" height="69.9" class="b-all"/><rect x="355.3" y="190.5" width="46" height="35.5" class="b-old"/></g><text x="378.3" y="250" class="ax" text-anchor="middle">2005</text><text x="378.3" y="149.1" class="lab num" text-anchor="middle">20</text><g class="bar"><rect x="452.0" y="160.7" width="46" height="65.3" class="b-all"/><rect x="452.0" y="184.7" width="46" height="41.3" class="b-old"/></g><text x="475.0" y="250" class="ax" text-anchor="middle">2015</text><text x="475.0" y="153.7" class="lab num" text-anchor="middle">19</text><g class="bar"><rect x="548.7" y="152.7" width="46" height="73.3" class="b-all"/><rect x="548.7" y="185.1" width="46" height="40.9" class="b-old"/></g><text x="571.7" y="250" class="ax" text-anchor="middle">2021</text><text x="571.7" y="145.7" class="lab num" text-anchor="middle">21</text></svg>
+      <p class="legend"><i class="k-all"></i>全体<i class="k-old"></i>うち60歳以上</p>
+      <p class="src">1975年度の約52万人から、2021年度は約21万人に。60歳以上は、1割未満から5割をこえました。<cite>環境省「年代別狩猟免許所持者数」</cite></p>
+    </figure>
+    <figure class="chart ratio" role="img" aria-label="捕獲されたシカやイノシシ10頭のうち、お肉になるのは1頭">
+      <figcaption><b>10頭のうち、お肉になるのは1頭</b><span>捕獲されたシカやイノシシのうち、処理施設でお肉になる割合（全国平均で約1割）</span></figcaption>
+      <div class="herd" aria-hidden="true"><img src="img/deer_mark.webp" alt="" class="on"><img src="img/deer_mark.webp" alt=""><img src="img/deer_mark.webp" alt=""><img src="img/deer_mark.webp" alt=""><img src="img/deer_mark.webp" alt=""><img src="img/deer_mark.webp" alt=""><img src="img/deer_mark.webp" alt=""><img src="img/deer_mark.webp" alt=""><img src="img/deer_mark.webp" alt=""><img src="img/deer_mark.webp" alt=""></div>
+      <p class="herd-key"><span class="on">お肉になる 1頭</span><span>お肉にならない 9頭</span></p>
+      <p class="src">残りの多くは、お肉として生かされていません。<cite>農林水産省「捕獲鳥獣のジビエ利用を巡る最近の状況」令和8年11月版</cite></p>
+    </figure>
+  </div></div>
+</section>
+
+<section class="chapter" aria-labelledby="c2">
+  <figure class="plate inset"><div class="frame"><img class="drift" src="img/e3.webp" alt="朝霧の杉林の中、山道を歩く猟師の後ろ姿の絵" width="1600" height="900" loading="lazy"><div class="mist"></div></div></figure>
+  <div class="wrap"><div class="col">
+    <div class="head"><span class="num">02</span><h2 id="c2">いただいた命を、むだにしない</h2></div>
+    <p>銀鏡に移り住んで、須賀は罠猟の免許を取り、猟友会に入りました。</p>
+    <p>山に入ると、獲ることは、いただくことなのだと分かります。捕獲されたシカの命を、おいしく、きちんといただきたい。それが、ジビスタのはじまりです。</p>
+    <ol class="flow" aria-label="山から、あなたの一食になるまで">
+      <li><img src="img/i1.webp" alt="" width="320" height="320" loading="lazy"><div><b>山</b><span>増えすぎたシカが、山と畑にいます。</span></div></li>
+      <li><img src="img/i2.webp" alt="" width="320" height="320" loading="lazy"><div><b>猟師</b><span>猟友会の猟師が、わなや猟で捕獲します。</span></div></li>
+      <li><img src="img/i3.webp" alt="" width="320" height="320" loading="lazy"><div><b>処理施設</b><span>捕獲してから2時間以内に運び、きれいなお肉にします。</span></div></li>
+      <li><img src="img/i4.webp" alt="" width="320" height="320" loading="lazy"><div><b>鉄板</b><span>粗く挽いてパティにし、鉄板で焼き上げます。</span></div></li>
+      <li><img src="img/i5.webp" alt="" width="320" height="320" loading="lazy"><div><b>あなたの一食</b><span>ジビエを、いつもの一食に。</span></div></li>
+    </ol>
+    <p class="note">鹿肉は、宮崎県西都市の めらんジビエ から仕入れています。</p>
+  </div></div>
+</section>
+
+<section class="chapter" aria-labelledby="c3">
+  <figure class="plate"><div class="frame"><img class="drift" src="img/e4.webp" alt="黒い鉄板でパティを焼く手元と、紙に包まれたバーガーの絵" width="1600" height="900" loading="lazy"><div class="steam" style="--x:28%;--y:53%;--xm:18.7%"><i></i><i></i><i></i></div><div class="steam" style="--x:47%;--y:53%;--xm:45.7%"><i></i><i></i><i></i></div><div class="steam" style="--x:66%;--y:53%;--xm:72.8%"><i></i><i></i><i></i></div></div><figcaption>※絵はイメージです</figcaption></figure>
+  <div class="wrap"><div class="col">
+    <div class="head"><span class="num">03</span><h2 id="c3">だから、バーガー屋です</h2></div>
+    <p>ジビエは「特別な日のごちそう」と思われがちです。でも、いつもの食事として食べてもらえたら、山の命は、もっと生かされます。</p>
+    <p>だから、いちばん気軽に手に取れる、ハンバーガーにしました。パティは鹿肉100%。粗く挽いて、鉄板で焼き上げます。</p>
+  </div></div>
+  <div class="wrap"><div class="wide">
+    <p class="menu-lead">イベントでお出ししているメニュー</p>
+    <ul class="burgers"><li><figure><img src="img/burger.webp" alt="プレミアムジビエチーズバーガーの写真" width="640" height="800" loading="lazy"></figure><div><p class="en">PREMIUM Gibier Cheese Burger</p><h3>プレミアムジビエチーズバーガー</h3><p class="desc">バターたっぷりの高級ブリオッシュバンズ＋フレッシュレタス＋フレッシュトマト＋チェダーチーズ＋タルタルバーガーソース</p></div></li><li><figure><img src="img/m_standard.webp" alt="スタンダードジビエチーズバーガーの写真" width="640" height="800" loading="lazy"></figure><div><p class="en">STANDARD Gibier Cheese Burger</p><h3>スタンダードジビエチーズバーガー</h3><p class="desc">小麦の風味のスタンダードバンズ＋チェダーチーズ＋タルタルバーガーソース</p></div></li></ul>
+    <ul class="gallery" aria-label="サイドとドリンク"><li><figure><img src="img/s_sausage.webp" alt="鹿肉ソーセージの写真" width="600" height="600" loading="lazy"><figcaption><span class="cat">SIDE</span><b>鹿肉ソーセージ</b><span class="d">無添加・手作りのロングソーセージ</span></figcaption></figure></li><li><figure><img src="img/s_bolo.webp" alt="ボロネーゼポテトの写真" width="600" height="600" loading="lazy"><figcaption><span class="cat">SIDE</span><b>ボロネーゼポテト</b><span class="d">鹿肉と銀鏡の筍のトマトソース</span></figcaption></figure></li><li><figure><img src="img/s_consomme.webp" alt="コンソメポテトの写真" width="600" height="600" loading="lazy"><figcaption><span class="cat">SIDE</span><b>コンソメポテト</b><span class="d">ゴロっとウェッジポテト</span></figcaption></figure></li><li><figure><img src="img/s_cola.webp" alt="クラフト柚子コーラの写真" width="600" height="600" loading="lazy"><figcaption><span class="cat">DRINK</span><b>クラフト柚子コーラ</b><span class="d">銀鏡ゆず×スパイス×甜菜糖</span></figcaption></figure></li><li><figure><img src="img/s_highball.webp" alt="柚子コークハイボールの写真" width="600" height="600" loading="lazy"><figcaption><span class="cat">DRINK</span><b>柚子コークハイボール</b><span class="d">アルコール入り（20歳以上の方に）</span></figcaption></figure></li></ul>
+    <p class="note gnote">※写真はイメージです。お店のメニューと価格は、オープンのときにお知らせします。</p>
+  </div></div>
+</section>
+
+<section class="chapter" aria-labelledby="c4">
+  <figure class="plate inset"><div class="frame"><img class="drift" src="img/e5.webp" alt="青緑の川と橋、瓦屋根の民家、段々畑、ゆずの木がある銀鏡の風景の絵" width="1600" height="900" loading="lazy"><div class="mist"></div></div></figure>
+  <div class="wrap"><div class="col">
+    <div class="head"><span class="num">04</span><h2 id="c4">銀鏡（しろみ）から、宮崎へ</h2></div>
+    <p>私たちが暮らす銀鏡は、宮崎県西都市の山あいにある、小さな集落です。澄んだ川、段々畑、ゆずの木。猟期になると、猟友会の人たちが毎週のように山に入ります。</p>
+    <figure class="map">
+      <img src="img/map.webp" alt="宮崎県の形をした版画風の地図。県の中ほどの山あいに、銀鏡の集落が赤い印で示されている" width="900" height="1200" loading="lazy">
+      <span class="pin" style="left:35.9%;top:41.1%"><b>銀鏡（しろみ）</b>宮崎県西都市</span>
+      <span class="airport" style="left:48.3%;top:69.1%"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15.5v-1.8l-8-5V3.6a1.5 1.5 0 0 0-3 0v5.1l-8 5v1.8l8-2.5v5.2l-2.2 1.6V21l3.7-1 3.7 1v-1.2L13 18.2V13z"/></svg><b>宮崎空港</b></span>
+      <span class="lbl" style="left:28%;top:63%">宮崎県</span>
+      <span class="lbl sea" style="left:76%;top:52%">日向灘</span>
+      <figcaption>※地図はイメージです</figcaption>
+    </figure>
+    <p>お店でバーガーを食べた人が、いつか銀鏡まで足をのばしてくれたら。山の暮らしや季節の行事にふれて、宮崎の山を好きになってくれたら。</p>
+    <p>ジビスタは、宮崎の山と町をつなぐ、小さな入口になりたいと思っています。</p>
+    <p class="note">野菜は、銀鏡の かぐらの里 から届きます。</p>
+  </div></div>
+</section>
+
+<section class="chapter" aria-labelledby="c5">
+  <figure class="plate"><div class="frame"><img class="drift" src="img/e6.webp" alt="木々に囲まれた広場のバーガーの屋台と、並ぶお客さんの後ろ姿の絵" width="1600" height="900" loading="lazy"><div class="steam" style="--x:55%;--y:55%;--xm:57.1%"><i></i><i></i><i></i></div></div><figcaption>※絵はイメージです</figcaption></figure>
+  <div class="wrap"><div class="col">
+    <div class="head"><span class="num">05</span><h2 id="c5">つくっている、2人のこと</h2></div>
+    <p>須賀正子と玉井克幸。2人で銀鏡に移り住み、ジビエバーガーをつくっています。</p>
+    <p>お店を持つ前から、宮崎県内のイベントに出店を重ねてきました。1日に約70食をお届けした日もあり、UMK（テレビ宮崎）のニュースや日テレNEWSでも紹介していただきました。</p>
+  </div></div>
+</section>
+</main>
+
+<section class="closing" aria-labelledby="c6">
+  <figure class="plate"><div class="frame"><img class="drift" src="img/e1.webp" alt="" width="1600" height="900" loading="lazy"><div class="mist"></div></div></figure>
+  <div class="wrap"><div class="col">
+    <h2 id="c6"><span>coming soon</span>お店を、つくっています。</h2>
+    <p>宮崎・青島で、初めてのお店の出店準備をしています。</p>
+    <p class="open-date"><span>OPEN予定</span>2027年2〜3月</p>
+    <p>オープンの日は、決まりしだい、InstagramとLINEで最初にお知らせします。</p>
+    <div class="links">
+      <a class="btn btn-ig" href="https://www.instagram.com/thegibierbrgrstand/" target="_blank" rel="noopener">
+        <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1" class="fill"/></svg>
+        <span class="t">Instagramを見る<small>@thegibierbrgrstand</small></span>
+        <svg class="arr" viewBox="0 0 22 10" aria-hidden="true"><path d="M0 5 H20 M15 1 L20 5 L15 9"/></svg>
+      </a>
+      <a class="btn btn-line" href="https://line.me/R/ti/p/@248tdeyr" target="_blank" rel="noopener">
+        <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5c-5 0-9 3.2-9 7.2 0 3.6 3.2 6.6 7.5 7.1l-.6 2.7 3.6-2.7c4.3-.6 7.5-3.5 7.5-7.1 0-4-4-7.2-9-7.2z"/></svg>
+        <span class="t">LINEで友だち追加<small>公式LINE @248tdeyr</small></span>
+        <svg class="arr" viewBox="0 0 22 10" aria-hidden="true"><path d="M0 5 H20 M15 1 L20 5 L15 9"/></svg>
+      </a>
+    </div>
+    <p class="last">山の恵みを、宮崎の町へ。<br>そして、町の人を、山へ。</p>
+  </div></div>
+</section>
+
+<footer class="wrap">
+  <img src="img/logo.png" alt="" width="299" height="400">
+  THE GIBIER BRGR STAND<br>
+  運営　合同会社Shoko＆Tama<br>
+  © 2026 THE GIBIER BRGR STAND
+</footer>
+
+<script>
+(()=>{const rm=matchMedia('(prefers-reduced-motion: reduce)');if(rm.matches)return;
+const imgs=[...document.querySelectorAll('.drift')];let tick=false;
+function upd(){const vh=innerHeight;for(const im of imgs){const r=im.parentElement.getBoundingClientRect();if(r.bottom<0||r.top>vh)continue;const c=(r.top+r.height/2-vh/2)/vh;im.style.setProperty('--py',(c*-4).toFixed(2)+'%')}tick=false}
+addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(upd)}},{passive:true});addEventListener('resize',upd);upd();})();
+</script>
+
+<script>
+(()=>{if(matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window))return;
+const io=new IntersectionObserver(es=>{for(const e of es){if(e.isIntersecting){e.target.classList.remove('pre');io.unobserve(e.target)}}},{threshold:.35});
+for(const c of document.querySelectorAll('.chart')){if(c.getBoundingClientRect().top>innerHeight){c.classList.add('pre');io.observe(c)}}})();
+</script>
+
+</body>
+</html>
